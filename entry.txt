@@ -1,0 +1,1 @@
+Rollback takes 30 seconds — I've never done one, but the doc says 30 seconds, so we're safe.
